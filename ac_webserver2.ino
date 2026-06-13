@@ -270,11 +270,11 @@ void setup() {
   
   setup_wifi();
 
-  if (!MDNS.begin("ac")) {
+  if (!MDNS.begin("ac")) { 
     Serial.println("Error setting up mDNS responder!");
   } else {
     Serial.println("mDNS responder started: http://ac.local");
-  }
+  }// This let's you use ac.local instead of typing IP address 192.168.1.204
 }
 
 void loop() {
