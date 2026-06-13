@@ -10,9 +10,9 @@
 
 const int irPin1 = 10;   // BEDROOM AC
 const int irPin2 = 9;    //LIVING ROOM AC
-
-const char* ssid = "ALLEGRO NOW2";
-const char* password = "Katt1023";
+//‐‐-------------- Change ssid and pass below to match your network
+const char* ssid = "ssid";
+const char* password = "pass";
 
 // Static IP
 IPAddress local_IP(192, 168, 1, 204);
